@@ -1,0 +1,332 @@
+type: collection.insomnia.rest/5.0
+name: S1_R6-AT1_PBE1 e Exemplos loja espricio
+meta:
+  id: wrk_6d6d6a221236412fadff72b536b2aecf
+  created: 1762167388252
+  modified: 1762167388252
+  description: ""
+collection:
+  - name: Loja espricio (Produtos)
+    meta:
+      id: fld_74e0fa944c3c4e4ea3fa52951a9de920
+      created: 1762167450591
+      modified: 1762167534000
+      sortKey: -1762167450592
+      description: ""
+    children:
+      - url: http://localhost:8081/produtos/1
+        name: PUT (produtos)
+        meta:
+          id: req_6dde43b0e85841079cc40c7e0203d3d5
+          created: 1762167455386
+          modified: 1762170067994
+          isPrivate: false
+          description: ""
+          sortKey: -1762167463961.5
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"id_produto" : "1",
+            	"descricao" : "chuteira nike",
+            	"valor": 15.00
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/produtos
+        name: POST (produtos)
+        meta:
+          id: req_bbb514f7726c420d8aabcef10cf4eb65
+          created: 1762167461893
+          modified: 1762170081579
+          isPrivate: false
+          description: ""
+          sortKey: -1762167464345
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "descricao": "chuteira nike",
+              "valor": 15.00
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/produtos/1
+        name: DELETE (produtos)
+        meta:
+          id: req_6b7fcddfc7514dce87ca13995d8d27ae
+          created: 1762167463578
+          modified: 1762170049568
+          isPrivate: false
+          description: ""
+          sortKey: -1762167463578
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"id_produto": 1,
+            	"descricao" : "chuteira nike",
+            	"valor" : "15.00"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/produto/1
+        name: GET (Selecionar produto)
+        meta:
+          id: req_92c8abc7ce064be5999d8f5248cb8c1e
+          created: 1762167465112
+          modified: 1762170107046
+          isPrivate: false
+          description: ""
+          sortKey: -1762167465112
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/produtos
+        name: GET (Visualizar Produtos)
+        meta:
+          id: req_761e17aba1954154a37fc0b36d349fdf
+          created: 1762167510415
+          modified: 1762170125629
+          isPrivate: false
+          description: ""
+          sortKey: -1762167510416
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Loja espricio (Clientes)
+    meta:
+      id: fld_96556bf326e543bfbe5d30b298d34755
+      created: 1762170160073
+      modified: 1762170301663
+      sortKey: -1762170160073
+      description: ""
+    children:
+      - url: http://localhost:8081/clientes
+        name: Criar novo cliente (Clientes)
+        meta:
+          id: req_5ac2adaa09e84d81b02523ccdd3048b0
+          created: 1762170164001
+          modified: 1762172500565
+          isPrivate: false
+          description: ""
+          sortKey: -1762170164001
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome" : "Julia",
+            	"cpf" : "49149675994"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes
+        name: Selecionar todos os clientes (Clientes)
+        meta:
+          id: req_8eef225fca644f0cafb0f0b1cf78cf95
+          created: 1762170166229
+          modified: 1762170343535
+          isPrivate: false
+          description: ""
+          sortKey: -1762170166229
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes
+        name: ERRO 409 (teste)
+        meta:
+          id: req_b65dd9db17ec4b7785e03e54fff9bb34
+          created: 1762170307645
+          modified: 1762170414872
+          isPrivate: false
+          description: ""
+          sortKey: -1762170163901
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome" : "Gabriel",
+            	"cpf" : "49149675885"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Loja espricio (Clientes) Atividades
+    meta:
+      id: fld_282206568bb74bfab789e9edac25686a
+      created: 1762195502219
+      modified: 1762774240558
+      sortKey: -1762195502219
+      description: ""
+    children:
+      - url: http://localhost:8081/cliente/1
+        name: Buscar Cliente por ID
+        meta:
+          id: req_973c7488736a43ef9f2d844095fc2c80
+          created: 1762195511181
+          modified: 1762772406797
+          isPrivate: false
+          description: ""
+          sortKey: -1762195513117
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes/6
+        name: Editar Cliente
+        meta:
+          id: req_9d43d0b7bbfb47748e153aab2ec14293
+          created: 1762197147007
+          modified: 1762777058741
+          isPrivate: false
+          description: ""
+          sortKey: -1762195513217
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              	"nome": "Esdras",
+            			"cpf": "49149675884"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes/7
+        name: Deletar Cliente
+        meta:
+          id: req_9d0f2150179d436a941efc0078fabeef
+          created: 1762774243017
+          modified: 1762777071261
+          isPrivate: false
+          description: ""
+          sortKey: -1762195513017
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.0.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_148cce4fc6fa0a684574d15b69c343a086038f9d
+    created: 1762167388275
+    modified: 1762167388275
+environments:
+  name: Base Environment
+  meta:
+    id: env_148cce4fc6fa0a684574d15b69c343a086038f9d
+    created: 1762167388264
+    modified: 1762167388264
+    isPrivate: false
